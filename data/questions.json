@@ -1,0 +1,317 @@
+{
+  "knowledgeChecks": {
+    "section1": [
+      {
+        "id": "kc1-1",
+        "bloomsLevel": "Remember",
+        "type": "multiple-choice",
+        "question": "Which of the following is considered Protected Health Information (PHI)?",
+        "options": [
+          "The total number of 911 calls your station responded to last month",
+          "A patient's name linked to their blood pressure reading in your ePCR",
+          "The make and model of your ambulance",
+          "General EMS training materials used by your agency"
+        ],
+        "correctIndex": 1,
+        "feedback": {
+          "correct": "Correct! A patient's name combined with health information (like a blood pressure reading) in an ePCR is PHI because it links an identifier to health data.",
+          "incorrect": "Not quite. PHI is individually identifiable health information. A patient's name linked to their blood pressure reading in your ePCR combines an identifier with health data — that's PHI."
+        }
+      },
+      {
+        "id": "kc1-2",
+        "bloomsLevel": "Remember",
+        "type": "multiple-choice",
+        "question": "How many categories of identifiers does HIPAA define that can make health information 'individually identifiable'?",
+        "options": [
+          "10",
+          "14",
+          "18",
+          "25"
+        ],
+        "correctIndex": 2,
+        "feedback": {
+          "correct": "Correct! HIPAA defines 18 types of identifiers. When any of these are linked to health information, it becomes PHI.",
+          "incorrect": "Actually, HIPAA defines 18 types of identifiers (such as name, date of birth, Social Security number, phone number, etc.) that can make health information individually identifiable."
+        }
+      }
+    ],
+    "section2": [
+      {
+        "id": "kc2-1",
+        "bloomsLevel": "Understand",
+        "type": "multiple-choice",
+        "question": "A paramedic gives a verbal patient report to the receiving ER nurse during hospital handoff. This disclosure is permitted under which category?",
+        "options": [
+          "Payment — because the hospital will bill for services",
+          "Treatment — because it's necessary for continuity of patient care",
+          "Healthcare Operations — because it's part of routine EMS workflow",
+          "It is NOT permitted — a signed authorization is required first"
+        ],
+        "correctIndex": 1,
+        "feedback": {
+          "correct": "Correct! Sharing patient information during a hospital handoff is a Treatment disclosure — it's essential for continuity of care. No patient authorization is needed for TPO disclosures.",
+          "incorrect": "This is a Treatment disclosure. Sharing patient information during handoff is necessary for continuity of care, which falls under the Treatment category of permitted uses. No authorization is needed."
+        }
+      }
+    ],
+    "section3": [
+      {
+        "id": "kc3-1",
+        "bloomsLevel": "Apply",
+        "type": "multiple-choice",
+        "question": "You're finishing a shift and notice your partner left an unlocked tablet with open ePCR records on the ambulance dashboard. What should you do?",
+        "options": [
+          "Leave it — your partner will handle it on their next shift",
+          "Lock the tablet screen and secure it in the designated storage area",
+          "Turn off the tablet and leave it on the dashboard",
+          "Take the tablet home for safekeeping"
+        ],
+        "correctIndex": 1,
+        "feedback": {
+          "correct": "Correct! You should lock the screen and secure the device in its designated storage area. This applies both physical safeguards (securing the device) and technical safeguards (locking the screen) to protect PHI.",
+          "incorrect": "The correct action is to lock the tablet screen and secure it in the designated storage area. Leaving PHI accessible — even between shifts — is a safeguard failure. Every crew member is responsible for protecting PHI."
+        }
+      },
+      {
+        "id": "kc3-2",
+        "bloomsLevel": "Apply",
+        "type": "multiple-choice",
+        "question": "Which combination of safeguards best protects patient data on a mobile ePCR device used in the field?",
+        "options": [
+          "Strong password only",
+          "Encryption, automatic screen lock, and strong password",
+          "Keeping the device in the ambulance at all times",
+          "Using a shared team login for convenience"
+        ],
+        "correctIndex": 1,
+        "feedback": {
+          "correct": "Correct! A layered approach — encryption (protects data if device is lost), automatic screen lock (prevents unauthorized viewing), and strong password (controls access) — provides comprehensive technical safeguards.",
+          "incorrect": "The best protection is a layered approach: encryption protects data if the device is stolen, automatic screen lock prevents unauthorized viewing, and a strong password controls access. A single safeguard is never enough."
+        }
+      }
+    ],
+    "section4": [
+      {
+        "id": "kc4-1",
+        "bloomsLevel": "Analyze",
+        "type": "multiple-choice",
+        "question": "An EMT posts on social media: 'Crazy night! Responded to a rollover on Highway 9 near Oak Street around 2 AM. The driver was in rough shape but we got them stabilized.' No name is mentioned. Is this a HIPAA violation?",
+        "options": [
+          "No — no patient name was used, so no PHI was disclosed",
+          "No — it's just a general description of the EMT's work night",
+          "Yes — the combination of location, time, and incident type could identify the patient",
+          "Yes — but only if someone actually identifies the patient from the post"
+        ],
+        "correctIndex": 2,
+        "feedback": {
+          "correct": "Correct! Even without a name, the specific location, time, and incident details create a combination that could identify the patient — especially in a small community. HIPAA doesn't require someone to actually be identified; the potential for identification is enough.",
+          "incorrect": "This IS a violation. The combination of specific location (Highway 9 near Oak Street), time (2 AM), and incident type (rollover) could identify the patient, especially in smaller communities. HIPAA protects against the potential for identification, not just actual identification."
+        }
+      },
+      {
+        "id": "kc4-2",
+        "bloomsLevel": "Analyze",
+        "type": "multiple-choice",
+        "question": "What is the key difference between accidentally viewing a patient record while searching for another patient versus deliberately looking up a neighbor's medical records out of curiosity?",
+        "options": [
+          "There is no difference — both are HIPAA violations",
+          "The accidental viewing is not a violation; the deliberate lookup is a violation because there is no treatment, payment, or operations purpose",
+          "The deliberate lookup is only a violation if you share what you found",
+          "Neither is a violation as long as you have system access"
+        ],
+        "correctIndex": 1,
+        "feedback": {
+          "correct": "Correct! Incidental exposure during legitimate work is not a violation if reasonable safeguards are in place. However, deliberately accessing records without a TPO purpose — often called 'snooping' — is a clear HIPAA violation regardless of whether you share the information.",
+          "incorrect": "Accidental viewing during legitimate work isn't a violation if safeguards are in place. But deliberately looking up records without a Treatment, Payment, or Operations purpose ('snooping') IS a violation — even if you never share what you found. Intent and purpose matter."
+        }
+      }
+    ],
+    "section5": [
+      {
+        "id": "kc5-1",
+        "bloomsLevel": "Evaluate",
+        "type": "multiple-choice",
+        "question": "During a patient transfer, a printed patient care report falls out of the ambulance in a hospital parking lot. A bystander picks it up and hands it back to you. Which statement best describes your obligation?",
+        "options": [
+          "No action needed — you got the report back and no harm was done",
+          "Shred the report and create a new one to eliminate the risk",
+          "Report the incident to your supervisor because this is a potential breach that requires investigation, even though the report was returned",
+          "Only report it if the bystander appeared to read the report"
+        ],
+        "correctIndex": 2,
+        "feedback": {
+          "correct": "Correct! Even though the report was returned, an unauthorized person had access to PHI. This is a potential breach that must be reported and investigated. The investigation will determine whether it qualifies as a reportable breach, but you are obligated to report it regardless of perceived harm.",
+          "incorrect": "You must report this to your supervisor. An unauthorized person had access to PHI — that's a potential breach requiring investigation. It doesn't matter that the report was returned or whether the person read it. Your role is to report; the compliance team determines severity."
+        }
+      }
+    ]
+  },
+  "finalAssessment": [
+    {
+      "id": "fa-1",
+      "bloomsLevel": "Remember",
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT one of the 18 HIPAA identifiers?",
+      "options": [
+        "Social Security number",
+        "Blood type",
+        "Email address",
+        "Vehicle license plate number"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Blood type is clinical information, not one of the 18 identifiers. However, when blood type is linked TO an identifier (like a name), the combination becomes PHI.",
+        "incorrect": "Blood type is clinical data, not one of the 18 HIPAA identifiers. The 18 identifiers include items like names, SSNs, email addresses, and even vehicle license plate numbers."
+      }
+    },
+    {
+      "id": "fa-2",
+      "bloomsLevel": "Remember",
+      "type": "true-false",
+      "question": "HIPAA's Privacy Rule applies only to electronic health records, not to verbal or paper-based patient information.",
+      "options": ["True", "False"],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! HIPAA's Privacy Rule covers PHI in ALL forms — electronic, paper, and verbal. Your radio transmissions, verbal reports, and printed PCRs are all protected.",
+        "incorrect": "False. HIPAA's Privacy Rule protects PHI in ALL forms — electronic, written/paper, AND verbal. Radio communications, verbal handoff reports, and printed run sheets are all covered."
+      }
+    },
+    {
+      "id": "fa-3",
+      "bloomsLevel": "Understand",
+      "type": "multiple-choice",
+      "question": "The 'Minimum Necessary Standard' means that when using or disclosing PHI, you should:",
+      "options": [
+        "Never share any patient information under any circumstances",
+        "Share only the minimum amount of PHI needed to accomplish the intended purpose",
+        "Share all available information so the receiving party has complete context",
+        "Only share PHI that the patient has specifically authorized"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! The Minimum Necessary Standard requires limiting PHI use and disclosure to the minimum amount needed for the task. For example, if billing only needs the diagnosis code and patient ID, don't send the entire care report.",
+        "incorrect": "The Minimum Necessary Standard requires you to limit PHI use and disclosure to only what is needed for the intended purpose. You don't withhold everything, but you don't over-share either."
+      }
+    },
+    {
+      "id": "fa-4",
+      "bloomsLevel": "Understand",
+      "type": "multiple-choice",
+      "question": "Which of the following scenarios represents a permitted disclosure under the Treatment, Payment, or Operations (TPO) exception?",
+      "options": [
+        "Telling your spouse about an interesting call you had today",
+        "Sending patient billing information to the insurance company for reimbursement",
+        "Sharing a patient's story in an EMS training class using their real name",
+        "Posting a dramatic rescue photo on the department's public Facebook page"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Sending billing information to an insurance company is a Payment disclosure — one of the three permitted TPO categories that don't require patient authorization.",
+        "incorrect": "Sending billing information to an insurance company is a Payment disclosure, which is permitted under TPO without patient authorization. The other options involve unauthorized disclosures."
+      }
+    },
+    {
+      "id": "fa-5",
+      "bloomsLevel": "Apply",
+      "type": "multiple-choice",
+      "question": "You receive a phone call from someone claiming to be a patient's spouse, asking about the patient's condition after a 911 call. What is the correct course of action?",
+      "options": [
+        "Provide the information since family members have a right to know",
+        "Ask the caller for the patient's date of birth to verify their identity, then share",
+        "Politely decline and explain that you cannot confirm or deny any patient information over the phone without proper authorization",
+        "Transfer the call to your supervisor so they can decide"
+      ],
+      "correctIndex": 2,
+      "feedback": {
+        "correct": "Correct! You cannot verify a caller's identity or relationship over the phone, and you should not confirm or deny whether someone was even a patient. Direct them to the receiving hospital if appropriate.",
+        "incorrect": "The correct response is to politely decline. You cannot verify identity or relationship over the phone. You should not even confirm whether the person was a patient. You may direct the caller to the receiving hospital."
+      }
+    },
+    {
+      "id": "fa-6",
+      "bloomsLevel": "Apply",
+      "type": "multiple-choice",
+      "question": "Your agency is switching to a new ePCR system. During the transition, which action best demonstrates proper PHI safeguards?",
+      "options": [
+        "Keeping both old and new systems running indefinitely so no data is lost",
+        "Printing all records from the old system as backup before switching",
+        "Ensuring data is encrypted during transfer, access controls are set up in the new system, and old system data is securely archived or destroyed per retention policies",
+        "Emailing all records to yourself as a personal backup"
+      ],
+      "correctIndex": 2,
+      "feedback": {
+        "correct": "Correct! Proper safeguards during a system transition include encrypted data transfer, configured access controls, and following retention/destruction policies for old data.",
+        "incorrect": "The correct approach involves encryption during transfer, proper access controls in the new system, and secure handling of old data per retention policies. Personal copies, indefinite dual systems, and mass printing all create unnecessary PHI exposure."
+      }
+    },
+    {
+      "id": "fa-7",
+      "bloomsLevel": "Analyze",
+      "type": "multiple-choice",
+      "question": "Two scenarios: (A) A paramedic discusses a patient case with another paramedic in the station for quality improvement purposes. (B) The same paramedic discusses the same case at a restaurant where other diners might overhear. Which analysis is correct?",
+      "options": [
+        "Both are violations because patient cases should never be discussed verbally",
+        "Neither is a violation because verbal discussions are not covered by HIPAA",
+        "Scenario A may be permitted under Operations if conducted with reasonable safeguards; Scenario B violates the Minimum Necessary Standard and fails to safeguard PHI from incidental disclosure in a public setting",
+        "Both are permitted as long as no patient name is used"
+      ],
+      "correctIndex": 2,
+      "feedback": {
+        "correct": "Correct! Quality improvement discussions fall under Healthcare Operations and can be permitted with proper safeguards. But the same conversation in a public restaurant fails to provide reasonable safeguards against incidental disclosure. Context matters.",
+        "incorrect": "Scenario A may be permitted under Operations (quality improvement) with proper safeguards. Scenario B is problematic because a public restaurant doesn't provide reasonable safeguards against incidental disclosure. The setting and safeguards matter as much as the content."
+      }
+    },
+    {
+      "id": "fa-8",
+      "bloomsLevel": "Analyze",
+      "type": "multiple-choice",
+      "question": "A news reporter arrives at an accident scene and asks you about the patient's condition. You say, 'I can't share that information.' The reporter then asks a bystander who overheard your radio transmission about the patient. Which HIPAA concern should be analyzed here?",
+      "options": [
+        "The bystander violated HIPAA by sharing what they heard",
+        "You violated HIPAA by using the radio where bystanders could hear",
+        "The radio transmission itself isn't a violation if operationally necessary, but agencies should implement safeguards like encrypted channels and minimizing PHI in radio traffic to reduce incidental exposure",
+        "No HIPAA concerns exist because the reporter obtained information from a non-covered entity"
+      ],
+      "correctIndex": 2,
+      "feedback": {
+        "correct": "Correct! Radio transmissions for operational purposes are permitted, but agencies should implement reasonable safeguards (encrypted channels, coded language, minimal PHI). The bystander isn't a covered entity, but the agency's duty is to minimize foreseeable exposure.",
+        "incorrect": "Radio communication for operations is permitted, but agencies must implement reasonable safeguards to minimize incidental exposure — such as encrypted channels and limiting PHI in transmissions. The focus should be on what the covered entity (your agency) can control."
+      }
+    },
+    {
+      "id": "fa-9",
+      "bloomsLevel": "Evaluate",
+      "type": "multiple-choice",
+      "question": "Rank these HIPAA violations from LEAST to MOST severe in terms of likely penalties:",
+      "options": [
+        "Accidentally faxing a PCR to the wrong number → Snooping on a celebrity's records → Selling patient data to a marketing company",
+        "Selling patient data → Snooping on records → Accidental fax",
+        "Snooping on records → Accidental fax → Selling patient data",
+        "All violations carry equal penalties regardless of intent"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! HIPAA penalties are tiered by knowledge and intent. An accidental fax (reasonable cause) carries lower penalties, unauthorized access (willful neglect) is more severe, and selling data (malicious intent/personal gain) carries the harshest criminal penalties — up to $250,000 and 10 years imprisonment.",
+        "incorrect": "HIPAA penalties are tiered: accidental/reasonable cause violations carry the lowest penalties, willful neglect (like snooping) is more severe, and violations for personal gain (selling data) carry the harshest criminal penalties — up to $250,000 fine and 10 years in prison."
+      }
+    },
+    {
+      "id": "fa-10",
+      "bloomsLevel": "Evaluate",
+      "type": "multiple-choice",
+      "question": "Your agency discovers that an employee has been accessing patient records of car accident victims and sharing information with a personal injury law firm in exchange for referral fees. Evaluate which response is most appropriate:",
+      "options": [
+        "Terminate the employee and consider the matter resolved internally",
+        "Report to the supervisor only and let them handle it through normal HR channels",
+        "Immediately report through GMR's Compliance Hotline (877-631-5722), preserve evidence, cooperate with the investigation, and notify HHS as this likely constitutes a criminal violation with malicious intent",
+        "Issue a written warning and require the employee to complete additional HIPAA training"
+      ],
+      "correctIndex": 2,
+      "feedback": {
+        "correct": "Correct! This scenario involves willful, criminal HIPAA violations for personal gain. It requires immediate compliance reporting, evidence preservation, full investigation, and likely HHS notification. Internal discipline alone is insufficient for violations of this severity.",
+        "incorrect": "This is a criminal HIPAA violation involving personal gain — the most serious category. It requires immediate compliance reporting through proper channels (GMR Compliance Hotline: 877-631-5722), evidence preservation, investigation, and HHS notification. Internal HR action alone is wholly insufficient."
+      }
+    }
+  ]
+}

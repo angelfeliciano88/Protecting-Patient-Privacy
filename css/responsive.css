@@ -1,0 +1,381 @@
+/* ============================================================
+   Responsive Design
+   Breakpoints: 1024px (tablet), 768px (small tablet), 480px (phone)
+   ============================================================ */
+
+@media (max-width: 1024px) {
+  :root {
+    --sidebar-width: 0px;
+  }
+
+  .sidebar {
+    transform: translateX(-280px);
+    width: 280px;
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .sidebar-overlay.active {
+    display: block;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .course-title-bar {
+    padding-left: 0;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+
+  .course-footer {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-banner {
+    padding: 48px 24px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .hero-meta {
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .section-header {
+    padding: 32px 20px 16px;
+    flex-direction: column;
+  }
+
+  .section-header h2 {
+    font-size: 1.35rem;
+  }
+
+  .section-illustration {
+    display: none;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 24px;
+  }
+
+  .footer-info { text-align: center; }
+  .footer-disclaimer { margin-left: 0; }
+  .footer-contact { justify-content: center; }
+  .course-footer { padding: 32px 20px; }
+
+  .content-block {
+    padding: 16px 20px;
+  }
+
+  .section-continue {
+    padding: 24px 20px;
+  }
+
+  /* Two-column layouts stack */
+  .two-column-highlight {
+    flex-direction: column;
+  }
+
+  .highlight-plus {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .two-column-compare {
+    grid-template-columns: 1fr;
+  }
+
+  /* Info cards stack to 2 columns */
+  .info-cards-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Drop zones stack on small screens */
+  .drop-zones {
+    grid-template-columns: 1fr;
+  }
+
+  /* Assessment info grid */
+  .assessment-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .assessment-results {
+    padding: 32px 20px;
+  }
+
+  .result-score {
+    font-size: 3rem;
+  }
+
+  /* Myth/fact grid to single column */
+  .myth-fact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Objectives grid adjusts */
+  .objectives-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Penalty tiers */
+  .tier-header {
+    flex-wrap: wrap;
+  }
+
+  /* Certificate form stacks */
+  .certificate-form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cert-input {
+    width: 100%;
+  }
+
+  /* Ambulance scene adjusts */
+  .ambulance-scene {
+    min-height: 280px;
+  }
+
+  .amb-element {
+    font-size: 0.65rem;
+    padding: 6px 10px;
+  }
+
+  /* Role selector stacks */
+  .role-selector { grid-template-columns: repeat(2, 1fr); }
+
+  /* Narrator callout stacks on mobile */
+  .narrator-callout { flex-direction: column; gap: 12px; }
+  .narrator-bubble::before { display: none; }
+
+  /* Opening vignette */
+  .opening-vignette { padding: 28px 20px; }
+  .vignette-text { font-size: 1rem; }
+  .vignette-highlight { font-size: 1.1rem; }
+
+  /* Learner pledge */
+  .pledge-header { padding: 16px 20px; }
+  .pledge-body { padding: 20px; }
+  .btn-pledge { width: 100%; justify-content: center; font-size: 0.9rem; padding: 12px 20px; }
+
+  /* Peer quotes */
+  .peer-quote { padding: 20px; }
+  .peer-quote::before { font-size: 3rem; top: 8px; left: 12px; }
+
+  /* Section transition */
+  .transition-inner { padding: 32px 24px; }
+  .transition-stat { font-size: 3rem; }
+
+  /* Supplemental interactives */
+  .phi-builder-columns { flex-direction: column; }
+  .phi-builder-combiner { padding-top: 0; justify-content: center; padding: 8px 0; }
+  .flow-choices { flex-direction: column; }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 15px;
+  }
+
+  .top-nav {
+    padding: 0 12px;
+  }
+
+  .course-title-text {
+    font-size: 0.85rem;
+  }
+
+  .hero-banner {
+    padding: 36px 16px;
+  }
+
+  .hero-title {
+    font-size: 1.65rem;
+  }
+
+  .section-header {
+    padding: 24px 16px 12px;
+    gap: 12px;
+  }
+
+  .section-number {
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+  }
+
+  .section-header h2 {
+    font-size: 1.15rem;
+  }
+
+  .content-block {
+    padding: 12px 16px;
+  }
+
+  .section-continue {
+    padding: 20px 16px;
+  }
+
+  /* Info cards to single column */
+  .info-cards-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* Identifier list compact on mobile */
+  .identifier-list li {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .identifier-list li strong {
+    min-width: auto;
+  }
+
+  /* Tabs stack into pills on mobile */
+  .tabs-header {
+    flex-wrap: wrap;
+  }
+
+  .tab-btn {
+    padding: 10px 12px;
+    font-size: 0.82rem;
+  }
+
+  .tab-panel {
+    padding: 16px;
+  }
+
+  /* Quiz options */
+  .quiz-option {
+    padding: 10px 12px;
+    font-size: 0.85rem;
+  }
+
+  /* Assessment */
+  .assessment-intro {
+    padding: 32px 16px;
+  }
+
+  .assessment-info-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .assessment-questions {
+    padding: 20px 16px;
+  }
+
+  .btn-continue {
+    width: 100%;
+    justify-content: center;
+    font-size: 0.88rem;
+    padding: 12px 16px;
+  }
+
+  .btn-start-assessment {
+    width: 100%;
+  }
+
+  .info-card:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+  }
+
+  /* Drag items get tap-to-select behavior */
+  .drag-item {
+    padding: 8px 12px;
+    font-size: 0.82rem;
+  }
+
+  /* Role selector stacks to single column on phone */
+  .role-selector { grid-template-columns: 1fr 1fr; }
+  .role-card { padding: 14px 10px; }
+  .role-card-title { font-size: 0.82rem; }
+
+  /* Vignette */
+  .opening-vignette { padding: 24px 16px; }
+  .vignette-text { font-size: 0.95rem; line-height: 1.7; }
+  .vignette-highlight { font-size: 1rem; }
+
+  /* Pledge */
+  .pledge-input { font-size: 0.9rem; }
+
+  /* Transition */
+  .transition-stat { font-size: 2.5rem; }
+  .transition-teaser { font-size: 1rem; }
+
+  /* Callouts */
+  .callout {
+    padding: 14px 16px;
+    gap: 10px;
+  }
+
+  /* Identifier list responsive */
+  .identifier-list li strong {
+    min-width: 120px;
+  }
+
+  /* Certificate canvas */
+  .certificate-preview canvas {
+    border-radius: var(--radius-sm);
+  }
+
+  /* Ambulance scene */
+  .ambulance-scene {
+    min-height: 240px;
+  }
+
+  .hotspot-dot {
+    width: 24px;
+    height: 24px;
+    font-size: 0.65rem;
+  }
+}
+
+/* ---- Print Styles ---- */
+@media print {
+  .top-nav, .sidebar, .progress-bar-container,
+  .btn-continue, .hamburger, .sidebar-overlay,
+  .course-footer {
+    display: none !important;
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding-top: 0;
+  }
+
+  .course-section {
+    page-break-inside: avoid;
+    border: none;
+  }
+
+  .content-block {
+    padding: 10px 0;
+  }
+
+  body {
+    font-size: 12pt;
+    color: black;
+  }
+}

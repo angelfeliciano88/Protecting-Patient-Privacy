@@ -1,0 +1,165 @@
+{
+  "researchDate": "2026-03-12",
+  "source": "globalmedicalresponse.com and sub-brand websites",
+
+  "gmrParentBrand": {
+    "name": "Global Medical Response",
+    "tagline": "Providing Care to the World at a Moment's Notice",
+    "headquarters": "4400 Hwy 121, Suite 700, Lewisville, TX 75056",
+    "logoUrls": {
+      "primary": "/img/gmr-logo-web.png",
+      "fullUrl": "https://www.globalmedicalresponse.com/img/gmr-logo-web.png"
+    },
+    "colors": {
+      "primary": {
+        "darkBlue": "#004987",
+        "mediumBlue": "#0076BC",
+        "lightBlue": "#00AEFF"
+      },
+      "secondary": {
+        "darkGray": "#58595B",
+        "mediumGray": "#707070",
+        "lightGray": "#9c9d9f",
+        "veryLightGray": "#F7F7F7",
+        "lightBlueGray": "#EBF2FA"
+      },
+      "accent": {
+        "red": "#DF1930",
+        "orange": "#f6921e",
+        "mutedBlue": "#6998C5",
+        "hoverBlue": "#2c9ddf"
+      },
+      "neutrals": {
+        "nearBlack": "#222",
+        "white": "#ffffff",
+        "lighterGray": "#BDBBC0"
+      }
+    },
+    "typography": {
+      "primaryFont": "Gotham Book",
+      "headingFont": "Gotham Medium",
+      "lightVariant": "Gotham Light",
+      "boldVariant": "Gotham Black",
+      "iconFonts": ["Font Awesome 5 Pro", "Fontello"],
+      "note": "Gotham typeface family used consistently across all GMR brands"
+    },
+    "designLanguage": {
+      "style": "Professional corporate healthcare aesthetic",
+      "characteristics": [
+        "Clean, structured layouts",
+        "Bold sans-serif typography (Gotham family)",
+        "Blue-dominant color palette conveying trust and authority",
+        "4px solid border accents in #0076BC",
+        "White/light gray backgrounds with blue/dark text",
+        "Red accents for urgency/CTAs",
+        "Consistent hover states using #00AEFF cyan"
+      ]
+    }
+  },
+
+  "subBrands": {
+    "amr": {
+      "name": "American Medical Response (AMR)",
+      "website": "amr.net",
+      "logoUrls": {
+        "primary": "https://www.amr.net/img/amr-logo-web.png",
+        "gmrLettermark": "https://www.amr.net/img/gmr-lettermark-amr_logo.png",
+        "onGmrSite": "https://www.globalmedicalresponse.com/getattachment/426998df-28d0-44f3-ba9f-cf7f81916f53/AMR_aGMR-solution_logo-01.png"
+      },
+      "colors": {
+        "primaryBlue": "#0056A2",
+        "accentRed": "#ce2041",
+        "darkCharcoal": "#2C2A29",
+        "interactiveBlue": "#146FF8",
+        "hoverBlue": "#0076BC",
+        "brightCyan": "#00aeef"
+      }
+    },
+
+    "airEvacLifeteam": {
+      "name": "Air Evac Lifeteam",
+      "website": "lifeteam.net",
+      "logoUrls": {
+        "primary": "https://www.lifeteam.net/img/ael-logo-web.png",
+        "gmrLettermark": "https://www.lifeteam.net/img/gmr-lettermark-airevac_logo.png",
+        "onGmrSite": "https://www.globalmedicalresponse.com/getattachment/45d68bb1-95a6-48bc-b2c9-0d4ef24fc4ac/Air-Evac-Horz_aGMR-solution_logo_RGB.png"
+      },
+      "colors": {
+        "primaryRed": "#C42032",
+        "secondaryNavy": "#1E3260",
+        "accentRed": "#DF1930",
+        "lightBlue": "#6998C5",
+        "infoBlue": "#0056a2"
+      },
+      "note": "Red and navy color scheme emphasizing urgency and trust"
+    },
+
+    "guardianFlight": {
+      "name": "Guardian Flight",
+      "website": "guardianflight.com",
+      "logoUrls": {
+        "primary": "https://www.guardianflight.com/img/guardian-logo-web.png",
+        "gmrLettermark": "https://www.guardianflight.com/img/gmr-lettermark-guardian_logo.png",
+        "onGmrSite": "https://www.globalmedicalresponse.com/getattachment/73a7e9bb-a03a-4e26-9977-b5ed9ab3e126/Guardian_aGMR-solution_logo.png"
+      },
+      "colors": {
+        "primaryRed": "#DF1930",
+        "secondaryDark": "#2C2A29",
+        "accentGreen": "#a3cc00",
+        "linkBlue": "#008dde",
+        "darkBlue": "#004987"
+      },
+      "note": "Red, dark charcoal, and green accent scheme"
+    },
+
+    "medTrans": {
+      "name": "Med-Trans Corporation",
+      "website": "med-trans.net",
+      "logoUrls": {
+        "primary": "https://www.med-trans.net/img/med-trans-logo-web.png",
+        "gmrLettermark": "https://www.med-trans.net/img/gmr-lettermark-medtrans_logo.png",
+        "onGmrSite": "https://www.globalmedicalresponse.com/getattachment/44e3c2b4-3c23-41a3-90fe-65c7ad931ca0/med-trans-logo-web.png"
+      },
+      "colors": {
+        "primaryBlue": "#0056A2",
+        "secondaryBlue": "#0076BC",
+        "darkNavy": "#002b69",
+        "darkBrown": "#2C2A29",
+        "linkBlue": "#008dde"
+      },
+      "note": "Blue-dominant scheme similar to parent GMR brand"
+    },
+
+    "reachAirMedical": {
+      "name": "REACH Air Medical Services",
+      "logoUrls": {
+        "onGmrSite": "https://www.globalmedicalresponse.com/getattachment/32be7de8-5fb0-4b4c-b174-6f75b79978dd/reach-logo-web.png"
+      },
+      "colors": {
+        "note": "Website was unreachable; colors not directly confirmed from their site"
+      }
+    },
+
+    "airMedInternational": {
+      "name": "AirMed International",
+      "logoUrls": {
+        "onGmrSite": "https://www.globalmedicalresponse.com/getattachment/821001c6-af69-49d2-8d81-c9e430b059dd/Air-Med_aGMR-solution_logo-01.png"
+      }
+    }
+  },
+
+  "sharedDesignSystem": {
+    "typography": "All sub-brands use the Gotham typeface family (Book, Medium, Light, Black weights)",
+    "iconFonts": "Font Awesome 5 Pro and Fontello used across all sites",
+    "sharedColors": {
+      "textGray": "#58595B",
+      "mediumGray": "#707070",
+      "lightGray": "#A6A7A9",
+      "borderGray": "#E2E3E5",
+      "backgroundGray": "#F4F5F7",
+      "warningOrange": "#f6921e",
+      "mutedBlue": "#6998C5"
+    },
+    "layoutPatterns": "Consistent header/footer structure with GMR parent branding, AirMedCare Network cross-promotion"
+  }
+}
